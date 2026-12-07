@@ -1,0 +1,15 @@
+# Checklist Service
+
+Публичный сервис для создания и отслеживания коллективных чек-листов (например, для подготовки к собеседованиям, обучения или организации мероприятий).
+
+## 🛠 Технологический стек
+*   **Backend:** Python, FastAPI
+*   **Database:** PostgreSQL
+*   **DevOps:** Docker, Ansible, Kubernetes (K3s), GitHub Actions, Argo CD
+*   **Monitoring:** Prometheus, Grafana
+
+## 🎯 Цель проекта
+Учебный production-grade проект для отработки практик DevOps / SRE на базе 3-х виртуальных машин.
+
+## 📌 Статус
+В разработке (Этап 1: Настройка репозитория).
